@@ -1,0 +1,8 @@
+fastmcp
+boto3
+#mcp
+google-cloud-compute
+google-cloud-storage
+google-api-python-client
+google-cloud-iam
+google-auth
